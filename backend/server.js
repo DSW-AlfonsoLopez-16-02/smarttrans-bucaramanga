@@ -75,6 +75,10 @@ app.get("/api/rutas/:id/buses", (req, res) => {
   ]);
 });
 
+app.get('/', (req, res) => {
+  res.send('Backend SmartTrans funcionando 🚍');
+});
+
 app.listen(PORT, () => {
   console.log(`Servidor corriendo en puerto ${PORT}`);
 });
